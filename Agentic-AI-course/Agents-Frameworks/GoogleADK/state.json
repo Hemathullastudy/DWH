@@ -1,0 +1,104 @@
+{
+  "carts": {
+    "aitrainingmind@gmail.com": {},
+    "akasokan@gmail.com": {}
+  },
+  "idempotency": {},
+  "orders": {
+    "ord_1220a072f2e0": {
+      "created_at_epoch": 1772394258.372326,
+      "idempotency_key": null,
+      "items": [
+        {
+          "line_total_usd": 799.0,
+          "name": "Apple iPhone 15",
+          "product_id": "phone-iphone-15",
+          "qty": 1,
+          "unit_price_usd": 799.0
+        }
+      ],
+      "order_id": "ord_1220a072f2e0",
+      "payment_method": "visa",
+      "shipping_address": "2775 , mn 55446",
+      "status": "CONFIRMED",
+      "total_usd": 799.0,
+      "user_email": "akasokan@gmail.com"
+    },
+    "ord_15f27a92a286": {
+      "created_at_epoch": 1777814654.3113751,
+      "idempotency_key": null,
+      "items": [
+        {
+          "line_total_usd": 799.0,
+          "name": "Apple iPhone 15",
+          "product_id": "phone-iphone-15",
+          "qty": 1,
+          "unit_price_usd": 799.0
+        }
+      ],
+      "order_id": "ord_15f27a92a286",
+      "payment_method": "VISA",
+      "shipping_address": "123 abc street,mn 55113",
+      "status": "CONFIRMED",
+      "total_usd": 799.0,
+      "user_email": "aitrainingmind@gmail.com"
+    },
+    "ord_53e709766428": {
+      "created_at_epoch": 1772889612.301443,
+      "idempotency_key": null,
+      "items": [
+        {
+          "line_total_usd": 799.0,
+          "name": "Apple iPhone 15",
+          "product_id": "phone-iphone-15",
+          "qty": 1,
+          "unit_price_usd": 799.0
+        }
+      ],
+      "order_id": "ord_53e709766428",
+      "payment_method": "visa",
+      "shipping_address": "2775 Abc street",
+      "status": "CONFIRMED",
+      "total_usd": 799.0,
+      "user_email": "aitrainingmind@gmail.com"
+    },
+    "ord_8d106ae8caf5": {
+      "created_at_epoch": 1772394351.350376,
+      "idempotency_key": null,
+      "items": [
+        {
+          "line_total_usd": 799.0,
+          "name": "Apple iPhone 15",
+          "product_id": "phone-iphone-15",
+          "qty": 1,
+          "unit_price_usd": 799.0
+        }
+      ],
+      "order_id": "ord_8d106ae8caf5",
+      "payment_method": "visa",
+      "shipping_address": "mn",
+      "status": "CONFIRMED",
+      "total_usd": 799.0,
+      "user_email": "aitrainingmind@gmail.com"
+    },
+    "ord_dec938278426": {
+      "created_at_epoch": 1777771118.8239412,
+      "idempotency_key": null,
+      "items": [
+        {
+          "line_total_usd": 799.0,
+          "name": "Apple iPhone 15",
+          "product_id": "phone-iphone-15",
+          "qty": 1,
+          "unit_price_usd": 799.0
+        }
+      ],
+      "order_id": "ord_dec938278426",
+      "payment_method": "VISA",
+      "shipping_address": "123 abc street, minneapolis, MN",
+      "status": "CONFIRMED",
+      "total_usd": 799.0,
+      "user_email": "aitrainingmind@gmail.com"
+    }
+  }
+}

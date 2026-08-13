@@ -1,0 +1,79 @@
+{
+  "eval_set_id": "Test1",
+  "name": "Test1",
+  "eval_cases": [
+    {
+      "eval_id": "casea6df4c",
+      "conversation": [
+        {
+          "invocation_id": "e-ee27471c-e7b0-4884-bef3-be228319c049",
+          "user_content": {
+            "parts": [
+              {
+                "text": "tell me about acme-noisebuds\n\n"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Acme-noisebuds have 42 units in inventory, with a SKU of ACM-NB-200, and a unit cost of $58.",
+                "thought_signature": "Cr8CAb4-9vudcPjaNxqmlQjkXKKegWqhkmGNr-Mlj79YlSNZOHgvPqzzaE-jc02kI7aiUCF1S5ybtBo9jGKKWOjAkXV3ubW0MsaTde5q1djVc1rq7kZNcLhZffG4dH1XS_L10LJ1aNj6Kd5dQGHpxaLZcLvIj101PgIJF-hxxfnyPfrUZftgKbnsdFkRR2EEKRoC9K3unKh8w9747N9npm4ENOGTL8oE3j680zHOhf0T9Joitre3uVskcBvaQue5ciI5UqBWjQXaeQzIqHRsXMyD_gzMJk6wi3GakOdbbRFlNW5qcyne1OOlWwh3Gl2Cd9vOfbD4MIN1SrY5xsyb_1VfWkBi3tL0IgTrimw2-9DtY-JwFBOWAj_7LgAXa6miRCGSlmtcB9IInGzcFWqXg5Mr1W70iHfhXmWQW-UJL2zewQ=="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "simple_product_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-fd16363e-a335-471d-8d49-0f5b364c3319",
+                        "args": {
+                          "product_id": "acme-noisebuds"
+                        },
+                        "name": "lookup_product_information"
+                      },
+                      "thought_signature": "CvwEAb4-9vtcs2IJvZ0-KtzqwUmg3eVob26BGCEjnorm6QItYBdyxPaUQbwVpVXqEpJrmaBoXQd59dmDnVw6KYLto5EpvZ3A5c4x6J0DPnWtO3Dhb4frbk-d6irBarYgUzta_Nof3Fh_sRJ-TIbTPbBpwuWo4JFOiCGE5Fu2sAwXGfzG_hgu9uk2tbtBTuU2at3hgqrb3JZPypmx2wrGNlOslnTY4Avo6A-onBkM8pNuyK1v9Z8mlGZQ6T_H3puDvZrAyQXE6t6rxsicXvTWE8m8R5ysFJofJ0ST13mCJkwif21kjqjvZWX-uiPftJc5qLn3jWARtkozMS0lIvmHiB04GtmeRcJvp_tBdGsE3nBhNqrkPUAcvondhV608JkSiQV4UdiYBxo0BGrezpPGuDJ6IHCb0df1aJh2XJpVeogaKABPXWSXwk3XOPNrpOmKyIQiPDAMZ8jbA1LL2zg6t0f2fyH83gX55B1zNfjlSr7GL7O6RGHW4iNJUGReFhSE1n_GKEf-e7hlAalmkQc3z6UQ3UJ3_UZ88d3RVfusBXb-QoL_fsMc0tQtdtu9pJglmg-n4HYb7D7yIrO3Cb_84XQtAsf2-NM7FxI9WC7TH3zVi8L9BxtBoWl8n0z_Fd54Jeyjc4EIviHbHuPCjvcgoQ6BhESpCOT2ZkA4U3MhOQtJtWAknTS_d0R2x0FCwM1Luo05wAYr1DP9unE-TiOgzPjIiyHhzkfJvaF9q506U9UdP24oFqZ3CyJOZIURb2KUvZ05woQOw8G7kQxCU1xx9b84SOs-oLpBTbfn4pIUI1vWxcN6x9pzzx0atZ-bWSbo0Wm7Xfs2-MTXinpbt2aj"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "simple_product_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-fd16363e-a335-471d-8d49-0f5b364c3319",
+                        "name": "lookup_product_information",
+                        "response": {
+                          "sku": "ACM-NB-200",
+                          "inventory": 42,
+                          "unit_cost": "$58"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1772375219.621195
+        }
+      ],
+      "session_input": {
+        "app_name": "product_eval",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1772375346.746347
+    }
+  ],
+  "creation_timestamp": 1772375343.294961
+}

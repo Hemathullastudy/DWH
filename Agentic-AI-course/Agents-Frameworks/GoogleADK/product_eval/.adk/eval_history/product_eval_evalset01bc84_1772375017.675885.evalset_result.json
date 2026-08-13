@@ -1,0 +1,747 @@
+{
+  "eval_set_result_id": "product_eval_evalset01bc84_1772375017.675885",
+  "eval_set_result_name": "product_eval_evalset01bc84_1772375017.675885",
+  "eval_set_id": "evalset01bc84",
+  "eval_case_results": [
+    {
+      "eval_set_file": "evalset01bc84",
+      "eval_set_id": "evalset01bc84",
+      "eval_id": "case5e3b64",
+      "final_eval_status": 1,
+      "eval_metric_results": null,
+      "overall_eval_metric_results": [
+        {
+          "metric_name": "tool_trajectory_avg_score",
+          "threshold": 1.0,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 1.0,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null
+          }
+        },
+        {
+          "metric_name": "response_match_score",
+          "threshold": 0.7,
+          "criterion": null,
+          "custom_function_path": null,
+          "score": 0.9787234042553191,
+          "eval_status": 1,
+          "details": {
+            "rubric_scores": null
+          }
+        }
+      ],
+      "eval_metric_result_per_invocation": [
+        {
+          "actual_invocation": {
+            "invocation_id": "e-c06952cc-fee7-424a-909c-cdaaf65c28cc",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "tel me about acme-noisebuds",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "The ACME NoiseBuds 200 are priced at $149 and feature Active Noise Cancellation (ANC), 30 hours of battery life, and 6-microphone call technology.",
+                  "thought": null,
+                  "thought_signature": "CvECAb4-9vs_-kIg3JzO5pbu7IdiAkDX7EKE4ylPO5mriew_RIfhR1PA1wgAhnFsSwu8aQJIMQsfwbWh-nMA-jU1NWKsyTHrIg2cTr2dUsq2WDtEOnIQLgyub5ga-rQqdZHdZ1Tbua56oUbbSSZJd2-x05zrnFU8fvsaas7vPObtleT-BKgKMpr2cYZMIHqi2wpgnWM5txJgSqJLco3EgEYT81b9cCk7sGEyK99pZVJKaITE103Q2_JeAtdHwo_MC23j3wZy6OMkyHONgkQ0xjLQ8drsJu9wZaF9h66c_nCMVQcJeAS7GmJ6HoS2O_W_C9Lw04FKafJJjs78mzddlcZePKs9WuYOc6miiMaj7mrWidM6gEu2WiTTCfUkrsAB5kkEdtfGiZjZ3IVNpnY1qr7e8YOkp4U6LwEqZqJUMFlZbKDxGRQs1h6-S_-N7Vf0cL-XuimNe2o9mP6QKTZQHQ5lBeYFeA8LaAm4fNfoSqemjxtP",
+                  "video_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "simple_product_agent",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": {
+                          "id": "adk-2d73da51-bb93-4a1b-b1b0-a4184e1c7a57",
+                          "args": {
+                            "product_id": "acme-noisebuds"
+                          },
+                          "name": "get_product_details",
+                          "partial_args": null,
+                          "will_continue": null
+                        },
+                        "function_response": null,
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": "CqcEAb4-9vtpAiJFdAJtU0Zbtmq6YIG_GrFjeOGbNOJv4VZVZZ1Ey2HXi14r0EJgNPyoJ1W0uupSkaMj7uvmXmFxxZPXKbJhTi-rRhKl6syWn9ZSlIQKUvdMnXyQ_D5wmdVDIyU3_xHjS7RGURIhcMJcHp_3pPmccMF1vpwDZUtT9oORuIB1TdA0Q6QwKOQVNKgFFVSAHVU9v6Y4O6pF44luIThaDrAb2ZvwxUU0f0Jwjl-4Yk3m8gMczg9oXg25SzDF-hVQwSHfuKaIRJxgFAnx7ZlCx_GTdvskvs4DRDbMQzPJKpIFgGm-1BZuwZSozss9R10MTpnCTK5f43ZEbM1B9f_jSJjrhLaGqitiaOLvjvpozN1JpxQ7wvdOFp47VNTeWhqEUd2N4k5qCdG_76dhmVRfRowGbTCrmDh3g2zNBak5gdXpgybpM2WNOZCThQgHuTAFosVcL9BcaHG4OlTQb5VuUCMyJzImwWScsFnKAxJtJ2Z4SntlahYsiL3O3YRSmqe3ySbeKFrT2t0GuthdupI51v9FQVw4grEgu7hSmjFDVxbN0vbeLgYcwr9QCeOcJwPjWNnyspHJYIeojko7dn9ZMz3LgUXWrBEAJqnwtp7B521dtUihQfC_GFqsE_xrdSnniov9DlMrrcgnSUTlWD85XZ46NZnc_cV4sYyHkZofSE4HHvOoNgZBQcG6ygRHzlbnX5owUcaPaSBkAm94ryeES5CJUdI=",
+                        "video_metadata": null
+                      }
+                    ],
+                    "role": "model"
+                  }
+                },
+                {
+                  "author": "simple_product_agent",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": null,
+                        "function_response": {
+                          "will_continue": null,
+                          "scheduling": null,
+                          "parts": null,
+                          "id": "adk-2d73da51-bb93-4a1b-b1b0-a4184e1c7a57",
+                          "name": "get_product_details",
+                          "response": {
+                            "name": "ACME NoiseBuds 200",
+                            "price": "$149",
+                            "features": [
+                              "ANC",
+                              "30h battery",
+                              "6-mic calls"
+                            ]
+                          }
+                        },
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null
+                      }
+                    ],
+                    "role": "user"
+                  }
+                }
+              ]
+            },
+            "creation_timestamp": 1772375016.480113,
+            "rubrics": null,
+            "app_details": {
+              "agent_details": {
+                "simple_product_agent": {
+                  "name": "simple_product_agent",
+                  "instructions": "CRITICAL RULES (MUST FOLLOW):\n1) You MUST call exactly ONE tool before you answer.\n2) Do NOT answer from memory.\n3) get_product_details → for customer info\n4) Get lookup_product_information\n- Use ONLY for: SKU, inventory\n- NEVER use this tool for customer-facing questions.\n\nUse the correct tool depending on the question.\n\nYou are an agent. Your internal name is \"simple_product_agent\".",
+                  "tool_declarations": [
+                    {
+                      "retrieval": null,
+                      "computer_use": null,
+                      "file_search": null,
+                      "code_execution": null,
+                      "enterprise_web_search": null,
+                      "function_declarations": [
+                        {
+                          "description": null,
+                          "name": "get_product_details",
+                          "parameters": {
+                            "additional_properties": null,
+                            "defs": null,
+                            "ref": null,
+                            "any_of": null,
+                            "default": null,
+                            "description": null,
+                            "enum": null,
+                            "example": null,
+                            "format": null,
+                            "items": null,
+                            "max_items": null,
+                            "max_length": null,
+                            "max_properties": null,
+                            "maximum": null,
+                            "min_items": null,
+                            "min_length": null,
+                            "min_properties": null,
+                            "minimum": null,
+                            "nullable": null,
+                            "pattern": null,
+                            "properties": {
+                              "product_id": {
+                                "additional_properties": null,
+                                "defs": null,
+                                "ref": null,
+                                "any_of": null,
+                                "default": null,
+                                "description": null,
+                                "enum": null,
+                                "example": null,
+                                "format": null,
+                                "items": null,
+                                "max_items": null,
+                                "max_length": null,
+                                "max_properties": null,
+                                "maximum": null,
+                                "min_items": null,
+                                "min_length": null,
+                                "min_properties": null,
+                                "minimum": null,
+                                "nullable": null,
+                                "pattern": null,
+                                "properties": null,
+                                "property_ordering": null,
+                                "required": null,
+                                "title": null,
+                                "type": "STRING"
+                              }
+                            },
+                            "property_ordering": null,
+                            "required": [
+                              "product_id"
+                            ],
+                            "title": null,
+                            "type": "OBJECT"
+                          },
+                          "parameters_json_schema": null,
+                          "response": null,
+                          "response_json_schema": null,
+                          "behavior": null
+                        },
+                        {
+                          "description": null,
+                          "name": "lookup_product_information",
+                          "parameters": {
+                            "additional_properties": null,
+                            "defs": null,
+                            "ref": null,
+                            "any_of": null,
+                            "default": null,
+                            "description": null,
+                            "enum": null,
+                            "example": null,
+                            "format": null,
+                            "items": null,
+                            "max_items": null,
+                            "max_length": null,
+                            "max_properties": null,
+                            "maximum": null,
+                            "min_items": null,
+                            "min_length": null,
+                            "min_properties": null,
+                            "minimum": null,
+                            "nullable": null,
+                            "pattern": null,
+                            "properties": {
+                              "product_id": {
+                                "additional_properties": null,
+                                "defs": null,
+                                "ref": null,
+                                "any_of": null,
+                                "default": null,
+                                "description": null,
+                                "enum": null,
+                                "example": null,
+                                "format": null,
+                                "items": null,
+                                "max_items": null,
+                                "max_length": null,
+                                "max_properties": null,
+                                "maximum": null,
+                                "min_items": null,
+                                "min_length": null,
+                                "min_properties": null,
+                                "minimum": null,
+                                "nullable": null,
+                                "pattern": null,
+                                "properties": null,
+                                "property_ordering": null,
+                                "required": null,
+                                "title": null,
+                                "type": "STRING"
+                              }
+                            },
+                            "property_ordering": null,
+                            "required": [
+                              "product_id"
+                            ],
+                            "title": null,
+                            "type": "OBJECT"
+                          },
+                          "parameters_json_schema": null,
+                          "response": null,
+                          "response_json_schema": null,
+                          "behavior": null
+                        }
+                      ],
+                      "google_maps": null,
+                      "google_search": null,
+                      "google_search_retrieval": null,
+                      "url_context": null
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "expected_invocation": {
+            "invocation_id": "e-403af8f7-4916-42c5-a83c-5c3ca385c009",
+            "user_content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "tel me about acme-noisebuds",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "final_response": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "The ACME NoiseBuds 200 are priced at $149 and feature Active Noise Cancellation (ANC), 30 hours of battery life, and 6-microphone calls.",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "intermediate_data": {
+              "invocation_events": [
+                {
+                  "author": "simple_product_agent",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": {
+                          "id": "adk-6b20f21e-8f0a-4b79-aae7-89699059bddc",
+                          "args": {
+                            "product_id": "acme-noisebuds"
+                          },
+                          "name": "get_product_details",
+                          "partial_args": null,
+                          "will_continue": null
+                        },
+                        "function_response": null,
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": "CpsDAb4-9vu-4ZX5mOkO5SdmvQb5fNAfpUIIFKUf8ZsAXrF4wwO4JWq7Hb298yHzPhKUG_Lo7V8AQrs1FpPjgxvmlnnKPVTzM6x3Xo62YYBvdPEa6yrhnCHL6R7Z-wXbtP-za1watcqLPz4FIkNUtUD1pTkPejUpJwPo3txxCRmbFkPyDFbqol__OKJScbLR4yb1xQZR30g3xNQHl9bqwtzltAAAGuA8tSDZJVFk_Lt_cl3tN3Ongj0pjsS9xbOqChKfOLXbCNe54A0IuroMYPUAoWX1DxRLV1TD-a_rpAIbOELEraIZlmFdysTLyhrepeCeqzgIYDTIz-oH1gBsPq-04_IMyTvRkErFKCyqnBgx3PFEqqMEw3dOwaWTX24KhnovsMVfW2BCeIE0mip3q3YsrOK5BB02WuUx5EBrIHnKbSPhaQJolFRS1rFwymeNnVm2UTlbUBw0Bh0cspJU62xVFCFC5DaD9jAKFjO51aszpOp22U88rHmNSrF4mBRg5t77VOc7Fp-R4L-IWYOXZ_3dM5jXQYTh0FVXAJjl",
+                        "video_metadata": null
+                      }
+                    ],
+                    "role": "model"
+                  }
+                },
+                {
+                  "author": "simple_product_agent",
+                  "content": {
+                    "parts": [
+                      {
+                        "media_resolution": null,
+                        "code_execution_result": null,
+                        "executable_code": null,
+                        "file_data": null,
+                        "function_call": null,
+                        "function_response": {
+                          "will_continue": null,
+                          "scheduling": null,
+                          "parts": null,
+                          "id": "adk-6b20f21e-8f0a-4b79-aae7-89699059bddc",
+                          "name": "get_product_details",
+                          "response": {
+                            "name": "ACME NoiseBuds 200",
+                            "price": "$149",
+                            "features": [
+                              "ANC",
+                              "30h battery",
+                              "6-mic calls"
+                            ]
+                          }
+                        },
+                        "inline_data": null,
+                        "text": null,
+                        "thought": null,
+                        "thought_signature": null,
+                        "video_metadata": null
+                      }
+                    ],
+                    "role": "user"
+                  }
+                }
+              ]
+            },
+            "creation_timestamp": 1772211325.678392,
+            "rubrics": null,
+            "app_details": null
+          },
+          "eval_metric_results": [
+            {
+              "metric_name": "tool_trajectory_avg_score",
+              "threshold": 1.0,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 1.0,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null
+              }
+            },
+            {
+              "metric_name": "response_match_score",
+              "threshold": 0.7,
+              "criterion": null,
+              "custom_function_path": null,
+              "score": 0.9787234042553191,
+              "eval_status": 1,
+              "details": {
+                "rubric_scores": null
+              }
+            }
+          ]
+        }
+      ],
+      "session_id": "___eval___session___5af801d7-5610-4bde-9eec-5c5354ae5223",
+      "session_details": {
+        "id": "___eval___session___5af801d7-5610-4bde-9eec-5c5354ae5223",
+        "app_name": "product_eval",
+        "user_id": "user",
+        "state": {
+          "__llm_request_key__": "8732e20a-d3af-4b38-be5d-695cbc2b0ffc"
+        },
+        "events": [
+          {
+            "model_version": null,
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "tel me about acme-noisebuds",
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "finish_reason": null,
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": null,
+            "usage_metadata": null,
+            "live_session_resumption_update": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "invocation_id": "e-c06952cc-fee7-424a-909c-cdaaf65c28cc",
+            "author": "user",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {},
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "id": "b7499e6a-6101-4596-bd15-d5153dcfa38d",
+            "timestamp": 1772375014.69138
+          },
+          {
+            "model_version": "gemini-2.5-flash",
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": {
+                    "id": "adk-2d73da51-bb93-4a1b-b1b0-a4184e1c7a57",
+                    "args": {
+                      "product_id": "acme-noisebuds"
+                    },
+                    "name": "get_product_details",
+                    "partial_args": null,
+                    "will_continue": null
+                  },
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": null,
+                  "thought": null,
+                  "thought_signature": "CqcEAb4-9vtpAiJFdAJtU0Zbtmq6YIG_GrFjeOGbNOJv4VZVZZ1Ey2HXi14r0EJgNPyoJ1W0uupSkaMj7uvmXmFxxZPXKbJhTi-rRhKl6syWn9ZSlIQKUvdMnXyQ_D5wmdVDIyU3_xHjS7RGURIhcMJcHp_3pPmccMF1vpwDZUtT9oORuIB1TdA0Q6QwKOQVNKgFFVSAHVU9v6Y4O6pF44luIThaDrAb2ZvwxUU0f0Jwjl-4Yk3m8gMczg9oXg25SzDF-hVQwSHfuKaIRJxgFAnx7ZlCx_GTdvskvs4DRDbMQzPJKpIFgGm-1BZuwZSozss9R10MTpnCTK5f43ZEbM1B9f_jSJjrhLaGqitiaOLvjvpozN1JpxQ7wvdOFp47VNTeWhqEUd2N4k5qCdG_76dhmVRfRowGbTCrmDh3g2zNBak5gdXpgybpM2WNOZCThQgHuTAFosVcL9BcaHG4OlTQb5VuUCMyJzImwWScsFnKAxJtJ2Z4SntlahYsiL3O3YRSmqe3ySbeKFrT2t0GuthdupI51v9FQVw4grEgu7hSmjFDVxbN0vbeLgYcwr9QCeOcJwPjWNnyspHJYIeojko7dn9ZMz3LgUXWrBEAJqnwtp7B521dtUihQfC_GFqsE_xrdSnniov9DlMrrcgnSUTlWD85XZ46NZnc_cV4sYyHkZofSE4HHvOoNgZBQcG6ygRHzlbnX5owUcaPaSBkAm94ryeES5CJUdI=",
+                  "video_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "finish_reason": "STOP",
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": {
+              "__llm_request_key__": "d1c28640-b0d7-4c3f-a19c-067c5af7027f"
+            },
+            "usage_metadata": {
+              "cache_tokens_details": null,
+              "cached_content_token_count": null,
+              "candidates_token_count": 23,
+              "candidates_tokens_details": null,
+              "prompt_token_count": 184,
+              "prompt_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 184
+                }
+              ],
+              "thoughts_token_count": 129,
+              "tool_use_prompt_token_count": null,
+              "tool_use_prompt_tokens_details": null,
+              "total_token_count": 336,
+              "traffic_type": null
+            },
+            "live_session_resumption_update": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "invocation_id": "e-c06952cc-fee7-424a-909c-cdaaf65c28cc",
+            "author": "simple_product_agent",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {
+                "__llm_request_key__": "d1c28640-b0d7-4c3f-a19c-067c5af7027f"
+              },
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null
+            },
+            "long_running_tool_ids": [],
+            "branch": null,
+            "id": "5f088c17-debd-4a2b-b383-0a9d987f6510",
+            "timestamp": 1772375014.692988
+          },
+          {
+            "model_version": null,
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": {
+                    "will_continue": null,
+                    "scheduling": null,
+                    "parts": null,
+                    "id": "adk-2d73da51-bb93-4a1b-b1b0-a4184e1c7a57",
+                    "name": "get_product_details",
+                    "response": {
+                      "name": "ACME NoiseBuds 200",
+                      "price": "$149",
+                      "features": [
+                        "ANC",
+                        "30h battery",
+                        "6-mic calls"
+                      ]
+                    }
+                  },
+                  "inline_data": null,
+                  "text": null,
+                  "thought": null,
+                  "thought_signature": null,
+                  "video_metadata": null
+                }
+              ],
+              "role": "user"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "finish_reason": null,
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": null,
+            "usage_metadata": null,
+            "live_session_resumption_update": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "invocation_id": "e-c06952cc-fee7-424a-909c-cdaaf65c28cc",
+            "author": "simple_product_agent",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {},
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "id": "f085da4e-91c2-4374-b217-37b27c6ffad2",
+            "timestamp": 1772375016.481137
+          },
+          {
+            "model_version": "gemini-2.5-flash",
+            "content": {
+              "parts": [
+                {
+                  "media_resolution": null,
+                  "code_execution_result": null,
+                  "executable_code": null,
+                  "file_data": null,
+                  "function_call": null,
+                  "function_response": null,
+                  "inline_data": null,
+                  "text": "The ACME NoiseBuds 200 are priced at $149 and feature Active Noise Cancellation (ANC), 30 hours of battery life, and 6-microphone call technology.",
+                  "thought": null,
+                  "thought_signature": "CvECAb4-9vs_-kIg3JzO5pbu7IdiAkDX7EKE4ylPO5mriew_RIfhR1PA1wgAhnFsSwu8aQJIMQsfwbWh-nMA-jU1NWKsyTHrIg2cTr2dUsq2WDtEOnIQLgyub5ga-rQqdZHdZ1Tbua56oUbbSSZJd2-x05zrnFU8fvsaas7vPObtleT-BKgKMpr2cYZMIHqi2wpgnWM5txJgSqJLco3EgEYT81b9cCk7sGEyK99pZVJKaITE103Q2_JeAtdHwo_MC23j3wZy6OMkyHONgkQ0xjLQ8drsJu9wZaF9h66c_nCMVQcJeAS7GmJ6HoS2O_W_C9Lw04FKafJJjs78mzddlcZePKs9WuYOc6miiMaj7mrWidM6gEu2WiTTCfUkrsAB5kkEdtfGiZjZ3IVNpnY1qr7e8YOkp4U6LwEqZqJUMFlZbKDxGRQs1h6-S_-N7Vf0cL-XuimNe2o9mP6QKTZQHQ5lBeYFeA8LaAm4fNfoSqemjxtP",
+                  "video_metadata": null
+                }
+              ],
+              "role": "model"
+            },
+            "grounding_metadata": null,
+            "partial": null,
+            "turn_complete": null,
+            "finish_reason": "STOP",
+            "error_code": null,
+            "error_message": null,
+            "interrupted": null,
+            "custom_metadata": {
+              "__llm_request_key__": "8732e20a-d3af-4b38-be5d-695cbc2b0ffc"
+            },
+            "usage_metadata": {
+              "cache_tokens_details": null,
+              "cached_content_token_count": null,
+              "candidates_token_count": 41,
+              "candidates_tokens_details": null,
+              "prompt_token_count": 258,
+              "prompt_tokens_details": [
+                {
+                  "modality": "TEXT",
+                  "token_count": 258
+                }
+              ],
+              "thoughts_token_count": 102,
+              "tool_use_prompt_token_count": null,
+              "tool_use_prompt_tokens_details": null,
+              "total_token_count": 401,
+              "traffic_type": null
+            },
+            "live_session_resumption_update": null,
+            "input_transcription": null,
+            "output_transcription": null,
+            "avg_logprobs": null,
+            "logprobs_result": null,
+            "cache_metadata": null,
+            "citation_metadata": null,
+            "interaction_id": null,
+            "invocation_id": "e-c06952cc-fee7-424a-909c-cdaaf65c28cc",
+            "author": "simple_product_agent",
+            "actions": {
+              "skip_summarization": null,
+              "state_delta": {
+                "__llm_request_key__": "8732e20a-d3af-4b38-be5d-695cbc2b0ffc"
+              },
+              "artifact_delta": {},
+              "transfer_to_agent": null,
+              "escalate": null,
+              "requested_auth_configs": {},
+              "requested_tool_confirmations": {},
+              "compaction": null,
+              "end_of_agent": null,
+              "agent_state": null,
+              "rewind_before_invocation_id": null
+            },
+            "long_running_tool_ids": null,
+            "branch": null,
+            "id": "6e77c9d1-6ef2-4684-9392-b3ab82d94ba4",
+            "timestamp": 1772375016.484548
+          }
+        ],
+        "last_update_time": 1772375016.484548
+      },
+      "user_id": "user"
+    }
+  ],
+  "creation_timestamp": 1772375017.675885
+}
